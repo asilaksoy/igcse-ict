@@ -17,7 +17,7 @@ export default defineConfig(({ mode }) => {
         ? viteSingleFile()
         : VitePWA({
             registerType: 'autoUpdate',
-            injectRegister: 'script',
+            injectRegister: false,
             includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'robots.txt'],
             manifest: {
               name: 'ICT Interactive – IGCSE ICT 0417',
@@ -45,6 +45,7 @@ export default defineConfig(({ mode }) => {
             },
           }),
     ],
+    resolve: single ? { alias: { 'virtual:pwa-register': '/src/pwa-noop.ts' } } : undefined,
     build: { outDir: single ? 'dist-single' : 'dist' },
   }
 })
