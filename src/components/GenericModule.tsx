@@ -18,6 +18,7 @@ import { StepOrder } from '../activities/StepOrder'
 import { CheckQuiz } from '../activities/CheckQuiz'
 import { ExamPractice } from '../activities/ExamPractice'
 import { VocabReview } from '../activities/VocabReview'
+import { ProjectCard } from '../pages/UnitPage'
 
 const SIM_TITLE = {
   network: { en: 'How data travels', tr: 'Veri nasıl gider?' },
@@ -195,6 +196,11 @@ export function GenericModule({ module, content: c, section, onSection, onBack }
       {section === 'activity' && (
         <div>
           <SectionTitle en="Activities" tr="Etkinlikler" />
+          {module.id === 'microprocessor-devices' && (
+            <div className="mb-5">
+              <ProjectCard open={() => (window.location.hash = 'unit-5-project')} />
+            </div>
+          )}
           <div className="mb-4 flex flex-wrap gap-2">
             {tabs.map((t) => (
               <button key={t.k} onClick={() => setTab(t.k)} className={`tap rounded-xl px-4 text-sm font-semibold ${tab === t.k ? 'bg-brand-500 text-white' : 'bg-ink-800 text-ink-300'}`}>

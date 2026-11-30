@@ -15,7 +15,7 @@ Not affiliated with or endorsed by Cambridge University Press & Assessment. Foun
 2. Input and output devices – 2.1 Input devices · 2.2 Direct data entry · 2.3 Output devices
 3. Storage devices and media
 4. Networks and the effects of using them – network devices, Wi-Fi and Bluetooth, cloud computing, internet/intranet/extranet, LAN/WLAN/WAN, security, authentication, electronic conferencing
-5. The effects of using IT – 5.1 Microprocessor-controlled devices · 5.2 Health problems
+5. The effects of using IT – 5.1 Microprocessor-controlled devices · 5.2 Health problems · Group project: Smart Home Designer (2035) and Autonomous Vehicles Debate, with a PDF report made in the browser
 
 ## Run locally
 ```bash
@@ -35,6 +35,8 @@ Each module's text and questions live in one file: `src/modules/<module>/content
 Author name, AI disclosure and licence: `src/data/site.ts`.
 
 ## Tech
+PDF reports: jsPDF, with Liberation Sans (SIL Open Font License 1.1) embedded for Turkish characters – see `src/project/fonts/README.txt`.
+
 React · TypeScript · Vite · Tailwind CSS · Framer Motion · vite-plugin-pwa (service worker, offline cache). No backend.
 
 ## Licence
