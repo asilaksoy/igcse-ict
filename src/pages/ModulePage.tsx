@@ -19,6 +19,8 @@ import { inputDevices } from '../modules/input-devices/content'
 import { directDataEntry } from '../modules/direct-data-entry/content'
 import { outputDevices } from '../modules/output-devices/content'
 import { storage } from '../modules/storage/content'
+import { microprocessorDevices } from '../modules/microprocessor-devices/content'
+import { healthProblems } from '../modules/health-problems/content'
 
 const CONTENT: Record<string, ModuleContent> = {
   'hardware-software': hardwareSoftware,
@@ -30,6 +32,8 @@ const CONTENT: Record<string, ModuleContent> = {
   'direct-data-entry': directDataEntry,
   'output-devices': outputDevices,
   storage,
+  'microprocessor-devices': microprocessorDevices,
+  'health-problems': healthProblems,
   'network-devices': networkDevices,
   'wireless-technologies': wireless,
   'cloud-computing': cloud,

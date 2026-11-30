@@ -125,6 +125,7 @@ export const UNITS: UnitMeta[] = [
   { id: 'unit-2', number: 2, icon: 'keyboard', title: { en: 'Input and output devices', tr: 'Giriş ve çıkış aygıtları' } },
   { id: 'unit-3', number: 3, icon: 'disk', title: { en: 'Storage devices and media', tr: 'Depolama aygıtları ve ortamları' } },
   { id: 'unit-4', number: 4, icon: 'lan', title: { en: 'Networks and the effects of using them', tr: 'Ağlar ve ağ kullanımının etkileri' } },
+  { id: 'unit-5', number: 5, icon: 'heart', title: { en: 'The effects of using IT', tr: 'Bilişim teknolojilerini kullanmanın etkileri' } },
 ]
 
 export const MODULES: ModuleMeta[] = [...UNIT1_3, ...UNIT4.map((m) => ({ ...m, unit: 4 }))]

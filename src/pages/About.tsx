@@ -25,8 +25,8 @@ export function About({ home }: { home: () => void }) {
       <Block en="What is this site?" tr="Bu site nedir?">
         <BiText
           t={{
-            tr: 'Bu site, Cambridge IGCSE ICT (0417) dersi için hazırladığım iki dilli bir çalışma sitesidir. İlk olarak kendi derslerimde öğrencilerimin tabletlerinden kullanması için yaptım. Türkçe destekli etkileşimli ICT kaynağı az olduğu için herkesin kullanımına açtım. Şu anda 1–4. üniteler var; diğer üniteleri zamanla ekleyeceğim.',
-            en: 'This is a bilingual study site for Cambridge IGCSE ICT (0417). I first made it for my own lessons, so my students could use it on their tablets. As there are few interactive ICT resources with Turkish support, I have made it open to everyone. Units 1–4 are available now; I will add the other units over time.',
+            tr: 'Bu site, Cambridge IGCSE ICT (0417) dersi için hazırladığım iki dilli bir çalışma sitesidir. İlk olarak kendi derslerimde öğrencilerimin tabletlerinden kullanması için yaptım. Türkçe destekli etkileşimli ICT kaynağı az olduğu için herkesin kullanımına açtım. Şu anda 1–5. üniteler var; diğer üniteleri zamanla ekleyeceğim.',
+            en: 'This is a bilingual study site for Cambridge IGCSE ICT (0417). I first made it for my own lessons, so my students could use it on their tablets. As there are few interactive ICT resources with Turkish support, I have made it open to everyone. Units 1–5 are available now; I will add the other units over time.',
           }}
         />
         <p className="mt-3 text-sm text-ink-400">

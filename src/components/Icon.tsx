@@ -35,6 +35,7 @@ const paths: Record<string, string> = {
   memory: 'M4 7h16v10H4zM8 7v10M12 7v10M16 7v10M6 17v3M18 17v3',
   vr: 'M3 8h18v8h-6l-3-3-3 3H3zM7 12h.01M17 12h.01',
   laptop2: 'M4 5h16v11H4zM2 19h20',
+  heart: 'M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z',
   spark: 'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6',
 }
 

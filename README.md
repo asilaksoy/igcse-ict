@@ -1,7 +1,7 @@
 # ICT Interactive – Cambridge IGCSE ICT 0417 (English / Türkçe)
 
 Free, interactive, bilingual learning website for **Cambridge IGCSE ICT (0417)**.
-Lessons, simulations, activities, quizzes and exam-style practice. Units 1–4 are available (17 modules); more units will be added. No sign-up, no tracking; progress is stored only in the visitor's browser.
+Lessons, simulations, activities, quizzes and exam-style practice. Units 1–5 are available (19 modules); more units will be added. No sign-up, no tracking; progress is stored only in the visitor's browser.
 
 > **Developed by Asil Aksoy, ICT Teacher, with AI assistance (Claude, by Anthropic).**
 > The teacher planned the project, set the requirements and directed the content; AI was used to write the code and draft the learning material.
@@ -15,6 +15,7 @@ Not affiliated with or endorsed by Cambridge University Press & Assessment. Foun
 2. Input and output devices – 2.1 Input devices · 2.2 Direct data entry · 2.3 Output devices
 3. Storage devices and media
 4. Networks and the effects of using them – network devices, Wi-Fi and Bluetooth, cloud computing, internet/intranet/extranet, LAN/WLAN/WAN, security, authentication, electronic conferencing
+5. The effects of using IT – 5.1 Microprocessor-controlled devices · 5.2 Health problems
 
 ## Run locally
 ```bash

@@ -1,8 +1,8 @@
 import type { ModuleMeta } from './types'
 
 /**
- * Units 1–3. Objectives follow the Cambridge IGCSE ICT 0417 syllabus (2026–2028),
- * sections 1, 2 and 3. No extra requirements are added.
+ * Units 1–3 and 5. Objectives follow the Cambridge IGCSE ICT 0417 syllabus (2026–2028),
+ * sections 1, 2, 3 and 5. No extra requirements are added.
  */
 export const UNIT1_3: ModuleMeta[] = [
   {
@@ -138,6 +138,43 @@ export const UNIT1_3: ModuleMeta[] = [
     objectives: [
       { en: 'Know the characteristics, uses, media, advantages and disadvantages of magnetic, optical and solid-state storage devices.', tr: 'Manyetik, optik ve katı hâl depolama aygıtlarının özelliklerini, kullanımlarını, ortamlarını, avantaj ve dezavantajlarını bilmek.' },
       { en: 'Magnetic: fixed and portable hard drives, magnetic tape. Optical: CD, DVD, Blu-ray. Solid-state: SSD, pen drive, flash drive, memory cards (SD, xD, CFast).', tr: 'Manyetik: sabit ve taşınabilir sabit diskler, manyetik bant. Optik: CD, DVD, Blu-ray. Katı hâl: SSD, USB bellek, flaş bellek, hafıza kartları (SD, xD, CFast).' },
+    ],
+  },
+  {
+    id: 'microprocessor-devices',
+    unit: 5,
+    number: '5.1',
+    icon: 'cpu',
+    syllabusRef: '5.1',
+    available: true,
+    title: { en: 'Microprocessor-Controlled Devices', tr: 'Mikroişlemci Kontrollü Cihazlar' },
+    summary: { en: 'Smart devices in the home and in transport.', tr: 'Evde ve ulaşımda akıllı cihazlar.' },
+    objectives: [
+      {
+        en: 'Know the positive and negative effects of microprocessors/smart devices in monitoring and controlling devices in the home, including the impact on lifestyle, leisure time, physical fitness, security of data and social interaction.',
+        tr: 'Evde cihazları izleyen ve kontrol eden mikroişlemcilerin/akıllı cihazların olumlu ve olumsuz etkilerini bilmek; yaşam tarzı, boş zaman, fiziksel sağlık, veri güvenliği ve sosyal etkileşim üzerindeki etkileri dahil.',
+      },
+      {
+        en: 'Know the positive and negative effects of microprocessors/smart devices in monitoring and controlling transport, including security of data, autonomous vehicles and transport safety.',
+        tr: 'Ulaşımı izleyen ve kontrol eden mikroişlemcilerin/akıllı cihazların olumlu ve olumsuz etkilerini bilmek; veri güvenliği, otonom araçlar ve ulaşım güvenliği dahil.',
+      },
+    ],
+  },
+  {
+    id: 'health-problems',
+    unit: 5,
+    number: '5.2',
+    icon: 'heart',
+    syllabusRef: '5.2',
+    available: true,
+    title: { en: 'Health Problems', tr: 'Sağlık Sorunları' },
+    summary: { en: 'RSI, back problems, eye problems and headaches.', tr: 'RSI, sırt sorunları, göz sorunları ve baş ağrıları.' },
+    objectives: [
+      {
+        en: 'Know the health issues related to the prolonged use of IT equipment: repetitive strain injury (RSI), back problems, eye problems and headaches.',
+        tr: 'BT ekipmanlarının uzun süre kullanımıyla ilgili sağlık sorunlarını bilmek: tekrarlayan zorlanma yaralanması (RSI), sırt sorunları, göz sorunları ve baş ağrıları.',
+      },
+      { en: 'Know the causes of these health issues and strategies for preventing them.', tr: 'Bu sağlık sorunlarının nedenlerini ve önleme yollarını bilmek.' },
     ],
   },
 ]
